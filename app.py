@@ -243,7 +243,7 @@ if st.button("CALCULAR ASIGNACIÓN", type="primary", use_container_width=True):
                     st.markdown(f"<div class='tarjeta-azul'><div class='numero-gigante'>{escaners_r}</div><div class='etiqueta-gigante'>Pre-escáneres</div></div>", unsafe_allow_html=True)
 
                 st.write("")
-                st.write(f"- **Personal total requerido:** {total_personal_r} empleados ({E} en piso + {faltantes} de apoyo).")
+                st.write(f"- **Personal total requerido:** {total_personal_r} empleados ({E} cobrando + {faltantes} de apoyo).")
                 st.write(f"- **Meta de pre-escaneo:** {pre_r} cuentas en total ({porcentaje_r:.1f}% de los {D} tickets).")
                 if escaners_r > 0:
                     cuentas_por_escaner_r = math.ceil(pre_r / escaners_r)
